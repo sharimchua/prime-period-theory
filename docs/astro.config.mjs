@@ -14,5 +14,10 @@ export default defineConfig({
       remarkPlugins: [remarkRewriteOkfLinks],
       rehypePlugins: [rehypeTableEnhance],
     })
+  },
+  redirects: {
+    // Old URLs found in Google Search Console
+    '/harmonic-profiler': '/applications/harmonic-profiler/',
+    '/components/designer': '/applications/designer/',
   }
 });
